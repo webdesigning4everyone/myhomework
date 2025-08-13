@@ -1,0 +1,42 @@
+/*Name this external file gallery.css*/
+body{
+		margin: 2%;
+		border: 1px solid black;
+		background-color: #b3b3b3;
+}
+#container{
+  width: 50%;
+  background-color: #8e68ff;
+	border:5px solid black;
+  margin: 0 27%;
+}
+#image{
+  position: relative;
+    line-height:650px;
+		width: 100%;
+    height: 650px;
+		margin:0 auto;
+    background-color: #8e68ff;
+    background-image: url('');
+    background-repeat: no-repeat;
+    color:#FFFFFF;
+    text-align: center;
+    background-size: 100vw;
+    margin-bottom:25px;
+    font-size: 150%;
+}
+#para{
+  position: absolute;
+  top: 40%;
+  left: 45%;
+  font-size: 30px;
+  color: #FFFFFF;
+}
+.preview{
+		width:10%;
+		margin-left:17%;
+    border: 10px solid black;
+}
+img{
+		width:95%;
+}
